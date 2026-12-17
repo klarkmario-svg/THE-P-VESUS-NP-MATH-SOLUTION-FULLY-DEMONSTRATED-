@@ -1,7 +1,7 @@
 # THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
 THE P VESUS NP MATH SOLUTION FULLY DEMONSTRATED 
 Formal Verification of [Problem Name] in Lean 4
-
+ 
 
 Overview
 
