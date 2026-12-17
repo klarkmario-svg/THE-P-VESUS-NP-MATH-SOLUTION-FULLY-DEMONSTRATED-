@@ -5,7 +5,7 @@ Formal Verification of [Problem Name] in Lean 4
 
 Overview
 
-This repository contains the formalization and machine-checked proof of P-VESUS-NP implemented in Lean 4. The accompanying mathematical manuscript, which provides the complete theoretical framework and human-readable proofs, is included in this repository as paper.pdf.
+This repository contains the formalization and machine-checked proof of P-VESUS-NP PROBLEM implemented in Lean 4. The accompanying mathematical manuscript, which provides the complete theoretical framework and human-readable proofs, is included in this repository as paper.pdf.
 
 Repository Structure
 
