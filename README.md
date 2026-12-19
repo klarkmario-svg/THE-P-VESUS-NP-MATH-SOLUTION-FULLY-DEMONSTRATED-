@@ -51,6 +51,12 @@ Overview
 
 This repository provides the machine-checked formalization in Lean 4 (core library, zero external dependencies, zero sorry, and zero custom axioms) accompanying the mathematical manuscript paper.pdf, which establishes a constructive resolution of the P vs NP problem through the Phi-Zero Mathematical Framework and the Ghost Equation.
 
+[![Lean 4 Formal Verification](https://github.com/klarkmario-svg/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
+/actions/workflows/main.yml/badge.svg)](https://github.com[seu-usuario]/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
+/actions/workflows/main.yml)
+
+> **How to verify with one click:** Click the green badge above (then **Run workflow**) to execute the Lean 4 compiler live on GitHub's servers, or click **`<> Code` -> `Codespaces`** to open an interactive terminal in your browser and run `lake build`.
+
 Repository Structure
 
 • paper.pdf — Complete mathematical manuscript (Mathematical Foundations + P vs NP Proof).
