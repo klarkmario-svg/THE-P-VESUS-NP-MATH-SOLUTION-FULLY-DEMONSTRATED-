@@ -24,9 +24,9 @@ If you do not have Lean 4 installed, follow the official installation instructio
 How to Build and Verify the Proof
 
 1. Clone the repository:bash
-git clone https://github.com/[your-username]/[repository-name].git
-cd [repository-name]
-Use o código com cuidado.
+git clone https://github.com/klarkmario-svg/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-.git
+cd THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
+
 2. Fetch pre-built Mathlib cache (if Mathlib is used):bash
 lake exe cache get
 Use o código com cuidado.
@@ -51,11 +51,6 @@ Overview
 
 This repository provides the machine-checked formalization in Lean 4 (core library, zero external dependencies, zero sorry, and zero custom axioms) accompanying the mathematical manuscript paper.pdf, which establishes a constructive resolution of the P vs NP problem through the Phi-Zero Mathematical Framework and the Ghost Equation.
 
-[![Lean 4 Formal Verification](https://github.com/klarkmario-svg/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
-/actions/workflows/main.yml/badge.svg)](https://github.com[seu-usuario]/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
-/actions/workflows/main.yml)
-
-> **How to verify with one click:** Click the green badge above (then **Run workflow**) to execute the Lean 4 compiler live on GitHub's servers, or click **`<> Code` -> `Codespaces`** to open an interactive terminal in your browser and run `lake build`.
 
 Repository Structure
 
