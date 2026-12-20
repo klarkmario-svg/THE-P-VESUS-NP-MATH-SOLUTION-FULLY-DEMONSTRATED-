@@ -24,7 +24,7 @@ If you do not have Lean 4 installed, follow the official installation instructio
 How to Build and Verify the Proof
 
 1. Clone the repository:bash
-git clone https://github.com/[your-username]/[repository-name].git
+git clone https://github.com/klarkmario-svg/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-.git
 cd [repository-name]
 Use o código com cuidado.
 2. Fetch pre-built Mathlib cache (if Mathlib is used):bash
