@@ -25,8 +25,8 @@ How to Build and Verify the Proof
 
 1. Clone the repository:bash
 git clone https://github.com/klarkmario-svg/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-.git
-cd [repository-name]
-Use o código com cuidado.
+cd THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
+
 2. Fetch pre-built Mathlib cache (if Mathlib is used):bash
 lake exe cache get
 Use o código com cuidado.
