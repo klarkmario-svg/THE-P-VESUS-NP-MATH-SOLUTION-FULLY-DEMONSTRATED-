@@ -9,7 +9,8 @@ This repository contains the formalization and machine-checked proof of P-VESUS-
 
 Repository Structure
 
-• paper.pdf — Complete mathematical paper detailing the theoretical definitions, lemmas, and main proof.
+• paper.pdf — Complete mathematical paper detailing the theoretical definitions, lemmas, and main proof. 
+you can chck the papet here or at my enodo : https://zenodo.org/records/25409165
 • Definitions.lean — Standard mathematical formulation of the problem statement using standard Lean / Mathlib types.
 • TheoryBase.lean — Core definitions and auxiliary lemmas developed for this proof.
 • MainProof.lean — Formal derivation of the main theorem (main_theorem).
