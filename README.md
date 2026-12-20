@@ -83,8 +83,8 @@ How to Build and Verify
 
 1. Install Lean 4: Ensure elan and lean4 are installed (leanprover.github.io).
 2. Clone and build the entire library:bash
-git clone https://github.com/[your-username]/[repository-name].git
-cd [repository-name]
+git clone https://github.com/klarkmario-svg/THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED.git
+cd THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED
 lake build
 
 3. Run the formal axiom audits:bash
