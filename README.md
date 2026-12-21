@@ -8,7 +8,7 @@ Formal Verification of THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED Problem i
 
 .                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
 
-										DEMNTRTIN
+										DEMONSTRATION
 										A EQUAÇÃO FANTASMA
 
                                                       X = x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n
