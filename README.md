@@ -16,12 +16,12 @@ Formal Verification of THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED Problem i
                                  DEMONSTRAÇÃO DA descoberta EQUAÇÃO fantasma em  um algoritmo rápido (em tempo polinomial)
 
                                          
-A descoberta fantasma é uma busca linear que surge de uma oportunidade.
-Se você tiver uma descoberta com dois ou mais termos, precisará de um sistema de equações para resolvê-la. Por exemplo:
+THE "GHOST EQUATION discovery" is a linear search that emerges from an opportunity.
+If you have a discovery involving two or more terms, you will need a system of equations to solve it. For example:
 x + y = a; x + y + z = c;
-x - y = b ou x - y - z = c.
-Sabe-se que, em um sistema de equações tradicional, quanto maior o número de termos, mais funciona se torna a solução:
-No contexto do problema P versus NP, quanto mais cidades (x, y, z, a, b, c...) existirem, mais complexo se torna o cálculo.
+x - y = b or x - y - z = c.
+It is known that, in a traditional system of equations, the greater the number of terms, the more involved the solution becomes:
+In the context of the P versus NP problem, the more cities (x, y, z, a, b, c...) there are, the more complex the calculation becomes.
           
                                        A "Equação Fantasma" resolve sistemas de equações usando apenas uma única linha.
 Por exemplo, como podemos resolver o sistema x+y=3, que tem apenas uma proposta, ao contrário do seguinte sistema de equações:
@@ -75,7 +75,7 @@ Equilíbrio via 'Φ': Na formulação da invenção "fantasma" —
  — o termo 'Φ' (o "agente fantasma") atua como um balanceador, tornando os termos estruturalmente equivalentes. Consequentemente, 'P' corresponde a qualquer termo individual, enquanto 'NP' corresponde a todo o espaço de busca. No contexto do problema clássico do "caixeiro viajante" (baseado em cidades), a distinção é crucial: a pergunta "existe uma rota mais curta que 
  km?" é um problema de decisão (NP-completo), enquanto "qual é a rota mais curta?" é um problema de otimização (NP-difícil). No entanto, nesta "equação fantasma", todos os termos são iguais; portanto, teoricamente, seria possível verificar-los todos. Esse mesmo raciocínio pode ser aplicado a modelos como Sudoku ou a Máquina de Turing, conforme demonstrado nos livros citados abaixo. Assim, nesta segunda abordagem, um quebra-cabeça Sudoku pode ser resolvido instantaneamente igualando o termo 'x' a todos os outros termos da sequência: 
 . Isso é detalhado no livro *Revealing the Phantom Equation* e no volume de 800 páginas relacionadas aqui.        
- THE PVERSUS NP SOLUTION #3                                 
+                                 THE PVERSUS NP SOLUTION #3                                  
                   EACH CONTEXST OF THE GHOST EQUAION SOLVES P  VERUS  NP LEAN CHECKED
 THE P VERSUS NP SOLUTION #3- USING THE EQUATION OF ALL FEATURE OF  THE GHOST EQUATION = Each new context  THE GHOS EQUTION HAS is also a solution to the P versus NP problem .Eg:.'1.VELOCIDADE INFINITA,2. RELAÇÃO ENTRE MATÉRIA E ENERGIA; 3. this has already been proven within the LEAN framework, and it has further been demonstrated that this occurs because it is the "phantom equation"—the equation of everything.
                                                                                                  LEAN ANALYS
@@ -107,7 +107,7 @@ ALL OF THIS WAS PROVED BY  LEAN
  
 
 
-Overview
+                                        Overview OF TDEMONTRATION
 
 This repository contains the formalization and machine-checked proof of P-VESUS-NP PROBLEM implemented in Lean 4. The accompanying mathematical manuscript, which provides the complete theoretical framework and human-readable proofs, is included in this repository as paper.pdf.
 
