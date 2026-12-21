@@ -24,22 +24,13 @@ It is known that, in a traditional system of equations, the greater the number o
 In the context of the P versus NP problem, the more cities (x, y, z, a, b, c...) there are, the more complex the calculation becomes.
           
                                        A "Equação Fantasma" resolve sistemas de equações usando apenas uma única linha.
-Por exemplo, como podemos resolver o sistema x+y=3, que tem apenas uma proposta, ao contrário do seguinte sistema de equações:
-Equação 1: x+y=5
-Equação 2: xy=1,
-enquanto este sistema tem apenas uma descoberta: x+y=3?
- 
-                 
-A "Equação Fantasma" resolve sistemas de equações usando apenas uma única linha, reinserindo o primeiro termo, 'x', transformando efetivamente o segundo termo em 'x'. Veja só:
-x + y = 3
-Vamos transformar 'y' em 'x' e reinseri-lo na pesquisa de uma reta.
- y = x + 1/x
- 
-Com 'y' transformado no formato 'x', a descoberta agora consiste exclusivamente em termos no formato 'x'.
-x + y = 3 → x (x + 1/x) = 3 → 2x² - 3x + 1 = 0,   
-Resolvendo a solução linearmente, teríamos = USANDO a fórmula de Bhaskara:
- x' = (3 + 1) / 4 = 4 / 4 = 1
- x'' = (3 - 1) / 4 = 2/4 = 1/2 (ou 0,5)
+For example, how can we solve the system $x+y=3$—which has only one solution—in contrast to a system like the following: Equation 1: $x+y=5$, Equation 2: $xy=1$?
+
+The "Ghost Equation" method solves systems of equations using a single line by re-expressing the second variable, $y$, in terms of $x$. Take a look: $x + y = 3$. Let’s express $y$ in terms of $x$ (using the relationship $y = 1/x$ derived from a hypothetical context) and substitute it back into the equation: $y = x + 1/x$.
+
+With $y$ now expressed in terms of $x$, the equation consists entirely of $x$ terms: $x + y = 3 \rightarrow x(x + 1/x) = 3 \rightarrow 2x^2 - 3x + 1 = 0$.
+
+Solving this, we apply the quadratic formula (often referred to as Bhaskara's formula in Brazil): $x' = (3 + 1) / 4 = 4 / 4 = 1$; $x'' = (3 - 1) / 4 = 2/4 = 1/2$ (or 0.5).
  
  
                                                          Equação linear em seu número de termos: (x, y, z, a, b, c...)=
