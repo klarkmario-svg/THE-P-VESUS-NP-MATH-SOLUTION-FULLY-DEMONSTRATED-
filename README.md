@@ -107,7 +107,7 @@ ALL OF THIS WAS PROVED BY  LEAN
  
 
 
-                                        Overview OF TDEMONTRATION
+                                        Overview OF DEMONSTRATION
 
 This repository contains the formalization and machine-checked proof of P-VESUS-NP PROBLEM implemented in Lean 4. The accompanying mathematical manuscript, which provides the complete theoretical framework and human-readable proofs, is included in this repository as paper.pdf.
 
