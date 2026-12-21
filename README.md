@@ -30,7 +30,7 @@ The "Ghost Equation" method solves systems of equations using a single line by r
 
 With $y$ now expressed in terms of $x$, the equation consists entirely of $x$ terms: $x + y = 3 \rightarrow x(x + 1/x) = 3 \rightarrow 2x^2 - 3x + 1 = 0$.
 
-Solving this, we apply the quadratic formula (often referred to as Bhaskara's formula in Brazil): $x' = (3 + 1) / 4 = 4 / 4 = 1$; $x'' = (3 - 1) / 4 = 2/4 = 1/2$ (or 0.5).
+Solving this, we apply the quadratic formula (often referred to as Bhaskara's formula): $x' = (3 + 1) / 4 = 4 / 4 = 1$; $x'' = (3 - 1) / 4 = 2/4 = 1/2$ (or 0.5).
  
  
                                                          Equação linear em seu número de termos: (x, y, z, a, b, c...)=
