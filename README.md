@@ -7,9 +7,9 @@ Formal Verification of THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED Problem i
 !!!TO BETTER UNDERSTAND THE MATH SOLUTION PLEASE READ 'PAPER' AND MANUALS V0 E V1 OF PHI ZERO ANDGHOST EQUATION FOUDATIONS::'Manual__Foundation' V0,V1 ETC DOCS. FOCUS IN THE DEMONSTTRED SECTIONS AND IN RESULTS IN THE VERY END OF THE  PAPER!!!
 
 .                         I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
-
+.
 										DEMONSTRATION
-										A EQUAÇÃO FANTASMA
+										THE GGHOST EQUATION
 
                                                       X = x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n
 
@@ -33,13 +33,13 @@ With $y$ now expressed in terms of $x$, the equation consists entirely of $x$ te
 Solving this, we apply the quadratic formula (often referred to as Bhaskara's formula): $x' = (3 + 1) / 4 = 4 / 4 = 1$; $x'' = (3 - 1) / 4 = 2/4 = 1/2$ (or 0.5).
  
  
-                                                         Equação linear em seu número de termos: (x, y, z, a, b, c...)=
-Equação crescendo termo a termo:
-1º termo → x
-2º termos (x, y) → x + (x + 1/x) 
-3º termos (x, y, z) → x + (x + 1/x) + x
-4º ou mais termos (x, y, z, a) → x + (x + 1/x) + x ... + x · Φ^1 (AQUI INSERIMOS O AGENTE FANTASMA DO EQUILÍBRIO, O 'Φ')
-5º ou mais termos (x, y, z, a, b, c...) → x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n (AQUI NASCE A EQUAÇÃO FANTASMA)
+Linear equation based on its number of terms: (x, y, z, a, b, c...)=
+Equation expanding term by term:
+1st term → x
+2nd terms (x, y) → x + (x + 1/x)
+3rd terms (x, y, z) → x + (x + 1/x) + x
+4th or more terms (x, y, z, a) → x + (x + 1/x) + x ... + x · Φ^1 (HERE WE INSERT THE 'GHOST AGENT' OF EQUILIBRIUM, 'Φ')
+5th or more terms (x, y, z, a, b, c...) → x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n (HERE THE 'GHOST EQUATION' IS BORN)
  
                                          THE PVERSUS NP SOLUTION #1                                
  
