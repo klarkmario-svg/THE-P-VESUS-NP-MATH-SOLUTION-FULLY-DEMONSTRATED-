@@ -24,9 +24,9 @@ It is known that, in a traditional system of equations, the greater the number o
 In the context of the P versus NP problem, the more cities (x, y, z, a, b, c...) there are, the more complex the calculation becomes.
           
                                        A "Equação Fantasma" resolve sistemas de equações usando apenas uma única linha.
-For example, how can we solve the system $x+y=3$—which has only one solution—in contrast to a system like the following: Equation 1: $x+y=5$, Equation 2: $xy=1$?
+For example, how can we solve the system $x+y=3$—which has only one solution—in contrast to a system like the following: Equation 1: $x+y=5$, Equation 2: $x-y=1$?
 
-The "Ghost Equation" method solves systems of equations using a single line by re-expressing the second variable, $y$, in terms of $x$. Take a look: $x + y = 3$. Let’s express $y$ in terms of $x$ (using the relationship $y = 1/x$ derived from a hypothetical context) and substitute it back into the equation: $y = x + 1/x$.
+The "Ghost Equation" method solves systems of equations using a single line by re-INSERTING the second variable, $y$, in terms of $x$. Take a look: $x + y = 3$. Let’s express $y$ in terms of $x$ (using the relationship $y = 1/x$ derived from a hypothetical context) and substitute it back into the equation: $y = x + 1/x$.
 
 With $y$ now expressed in terms of $x$, the equation consists entirely of $x$ terms: $x + y = 3 \rightarrow x(x + 1/x) = 3 \rightarrow 2x^2 - 3x + 1 = 0$.
 
