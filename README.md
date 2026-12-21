@@ -4,6 +4,7 @@
 
 Formal Verification of THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED Problem in Lean 4
  
+!!!!!TO BETTER UNDERSAND THE MATH SOLUTION PLEASE READ 'Manual__Foundations_of_Phi_zero_Math_&_Ghost_Equation' DOC!!!!!!!
 
 Overview
 
