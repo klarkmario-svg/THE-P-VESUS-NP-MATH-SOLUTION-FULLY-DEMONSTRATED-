@@ -19,7 +19,7 @@ Formal Verification of THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED Problem i
 
                    X = x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n
 
-				   
+				     THE GHOST EQUATION ORIGENS  
 
   Demonstration of the discovery of a "ghost" equation using a fast (polynomial-time) algorithm
                                          
@@ -47,7 +47,28 @@ Equation expanding term by term:
 3rd terms (x, y, z) → x + (x + 1/x) + x
 4th or more terms (x, y, z, a) → x + (x + 1/x) + x ... + x · Φ^1 (HERE WE INSERT THE 'GHOST AGENT' OF EQUILIBRIUM, 'Φ')
 5th or more terms (x, y, z, a, b, c...) → x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n (HERE THE 'GHOST EQUATION' IS BORN)
- 
+
+ Every number Is a fractal 
+Por que essa transformação e reinclusão de 'y' em 'x' — na forma 'x + 1/x...' — é possível? Isso é possível porque qualquer número pode sofrer uma forma de diluição numérica, seguindo um padrão semelhante à natureza fractal da proporção áurea, phi (φ)?
+                                                                                        φ = φ+1/φ+1/ φ …
+                                                                                    Todo número é um fractal. 
+                                                                            φ = 1 + 1 / (1 + 1 / (1 + 1 / (1 + ...))), então:
+                                                                                                x + (x + 1/x) + x.... ou
+                                                                   x = x + 1 / (x + 1 / (x + 1 / (1 + ...))),… ou simplesmente
+                                                                             x = x + 1/x - como o número em um formato fractal  
+ Every number is afractal that opens infinitely
+Because it is a fractal, every number unfolds infinitely—as demonstrated by the "ghost equation"—which 
+means that any number can be represented in the fractal format x + (x + 1/x) + ...—both as a 
+term within the discovery and as the discovery in its entirety. Thus, for 
+a number 'N'—where 'N' = 3—we have
+:
+3 = x
+3 = x + (x + 1/x) 
+3 = x + (x + 1/x) + x
+3 = x + (x + 1/x) + x ... + x · Φ^1
+3 = x + (x + 1/x) + x ... + x · Φ^1 + x · Φ^2 + · ·· + x · Φ^n
+
+N ≡x + y ≡ x + (x + 1/x) ≡ x + (x + 1/x) ≡ x·Φ¹ ≡ x·Φ² + ... ≡ x·Φⁿ≡ N
                                          THE PVERSUS NP SOLUTION #1                                
  
  
