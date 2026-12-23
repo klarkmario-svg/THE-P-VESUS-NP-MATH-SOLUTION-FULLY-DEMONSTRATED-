@@ -1,7 +1,6 @@
 # P versus NP — corrected, auditable Lean 4 statement
 
-One of the nine `clay-nine-corrected` ZIPs (one per problem, as delivered — now corrected
-and returned). This is one of the 7 Clay Millennium Problems. Poincaré is absent on purpose: it was solved by Perelman (2002–03;
+One of the nine `clay-nine-OFICIAL QUESTIONS`). This is one of the 7 Clay Millennium Problems. Poincaré is absent on purpose: it was solved by Perelman (2002–03;
 prize awarded 2010, declined). The nine problems of the combined project
 are listed as posed, each carrying its official statement verbatim.
 
