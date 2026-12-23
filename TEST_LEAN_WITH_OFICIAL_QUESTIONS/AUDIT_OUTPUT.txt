@@ -1,0 +1,8 @@
+'pzf_pvsnp' depends on axioms: [sorryAx]
+'pzf_not_pvsnp' depends on axioms: [sorryAx]
+'phi_zero_formal_banned' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'sanity_sat_accepts_valid' does not depend on any axioms
+'sanity_sat_rejects_invalid' does not depend on any axioms
+'sanity_sat_rejects_empty_clause' does not depend on any axioms
+'sanity_sat_empty_formula_vacuous' does not depend on any axioms
+'sanity_sat_rejects_wrong_assignment' does not depend on any axioms
