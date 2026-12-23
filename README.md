@@ -19,21 +19,12 @@ THE 4 LEAN TESTS MADE FOR THIS SOLUTION YOU CAN RUN FOR YOURSEL=
 #5 Generate your own version of the test within the Lean framework by USING concepts from the theory IN MANUAL OF  FUNDATIONS E FROM PAPER - INCLUDING THE OFFICIAL QUESTION ACCORDING THE CLAY [MATHEMATICS INSTITUTE] OR ANOTHER INSTITUTION THAT EVALUATES THE PROBLEM , Build it yourself by applying the mathematical concepts presented here—as well as general mathematical principles and those found in the paper—and run the code in VS Code on your own PC.or ask an AI to do it for you, 
 
 
-#4 SUBMITTING THE ZIPPED LEAN CODE MADE BY ONE AI TO ANOTHER AI — we said nothing about the theories: we just submitted the package and asked to test the theory only.
 
+P vs NP (formal definition)
 
-. I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
+• Official source: Stephen Cook — Clay Mathematics Institute
+• Requirement: To determine whether every language accepted by a non-deterministic algorithm in polynomial time (based on the formal Turing machine model) is also accepted by a deterministic algorithm in polynomial time.
 
-How to Build and Verify Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the problem package navier-stokes (Article 9 of 9). Part of the phi-zero-formal test base: every theorem here is proved inside Lean 4 core with no sorry, no custom axiom, no native_decide.
-   TE PROBLEM =
-
-
-. I AM CONSTANTLY IMPROVING THIS 'README' EXPLANATIONS IN THIS SECTTION
-
-How to Build and Verify Lean 4.14.0 core package (no Mathlib) of the Ghost Equation Series — the problem package navier-stokes (Article 9 of 9). Part of the phi-zero-formal test base: every theorem here is proved inside Lean 4 core with no sorry, no custom axiom, no native_decide.
-   TE PROBLEM =
-WHAT THE PROBLEM MEANS (the classic context)
-In the classic Traveling-Salesman context, the problem P versus NP asks for a route that visits every city and returns to the start within a distance bound, and then compares the effort of finding that route with the effort of merely verifying a pre-existing one. Finding it (class P) requires a polynomial-time algorithm whose step count does not explode as cities are added; verifying it (class NP) only requires summing the distances along the listed order. The bottleneck is combinatorial: every new city multiplies the possible routes. “Is there a route shorter than X km?” is a decision problem (NP-complete); “which is the shortest route?” is an optimization problem (NP-hard).
 
 # THE-P-VESUS-NP-MATH-SOLUTION-FULLY-DEMONSTRATED-
 
