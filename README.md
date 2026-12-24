@@ -1,6 +1,6 @@
  Formal Verification of 'THE-P-VESUS-NP' Problem via Phi-Zero Mathematics in Lean 4
 
- BELLOW YOU WILL RAD HOW TO RUN THE LEAN TES BY YOUR SELF AND THE THEEORY USED TO SOLVE THE PROBBLE   
+ BELLOW YOU WILL RRAD HOW TO RUN THE LEAN TEST BY YOUR SELF AND THE THEORY USED TO SOLVE THE PROBLEM   
  .
  
                                                                                     ATENTION
