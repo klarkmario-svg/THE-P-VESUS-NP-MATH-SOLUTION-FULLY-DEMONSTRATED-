@@ -1,5 +1,7 @@
 Formal Verification of the Beal Conjecture via Phi-Zero Mathematics in Lean 4
 
+note - - If you submit this material to an AI, ask for an in-depth analysis—not just a superficial read—to avoid errors on the AI's part.--
+
 Citation & License
 
 • Source Code (.lean): Licensed under the Apache License 2.0 (LICENSE). • Manuscript (paper.pdf): Copyright © 2026 L. M. de Oliveira. All rights reserved. L. M. de Oliveira (2026). Citation LEANDRO., M. D. O. (2026). SOLVING THE 'P VERSUS NP PROBLEM' USING PHIZERO MATH AND THE GHOST EQUATION FULLY MATH EXPLAINNED AND 'LEAN 4' TESTED AND 100% ACCURACY PROVED. Zenodo. https://doi.org/10.5281/zenodo.25585243
