@@ -1,6 +1,6 @@
 Formal Verification of the Beal Conjecture via Phi-Zero Mathematics in Lean 4
 
-note - - If you submit this material to an AI, ask for an in-depth analysis—not just a superficial read—to avoid errors on the AI's part.--
+Note: If you submit this material to an AI, request an in-depth analysis—rather than just a superficial read — to help prevent errors on the AI's part.
 
 Citation & License
 
